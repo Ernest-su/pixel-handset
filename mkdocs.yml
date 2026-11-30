@@ -1,0 +1,10 @@
+site_name: Pixel Handset
+site_description: 基于 Kotlin Multiplatform 和 Compose 的中文功能机模拟器
+theme:
+  name: mkdocs
+  locale: zh_CN
+nav:
+  - 项目简介: index.md
+  - 实现需求: requirements.md
+  - 使用与构建: guide.md
+  - 架构与扩展: architecture.md
