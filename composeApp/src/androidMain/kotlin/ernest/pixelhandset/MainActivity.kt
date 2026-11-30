@@ -61,8 +61,8 @@ private class AndroidHost(activity: ComponentActivity) : Host {
 
     init {
         engine = TextToSpeech(activity.applicationContext) { status ->
-            activity.runOnUiThread {
-                val tts = engine ?: return@runOnUiThread
+            activity.window.decorView.post {
+                val tts = engine ?: return@post
                 val voice = if (status == TextToSpeech.SUCCESS) {
                     runCatching {
                         tts.voices.orEmpty().firstOrNull {

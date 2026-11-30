@@ -41,7 +41,7 @@ private val Ink = Color(0xFF0C3150)
 private val Blue = Color(0xFF124DC4)
 private val Ice = Color(0xFFDBF3FC)
 private val Gold = Color(0xFFFFDAA5)
-private val LocalLcdFont = staticCompositionLocalOf { FontFamily.Monospace }
+private val LocalLcdFont = staticCompositionLocalOf<FontFamily> { FontFamily.Monospace }
 
 @Composable
 internal fun Handset(host: Host, modifier: Modifier = Modifier) {
